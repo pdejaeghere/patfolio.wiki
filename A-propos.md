@@ -1,4 +1,4 @@
-J’aime construire,  
+*J’aime construire,  
 J’aime accompagner,  
 J’aime transmettre,  
 J’aime explorer !*
