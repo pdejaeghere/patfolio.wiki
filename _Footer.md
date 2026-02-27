@@ -1,2 +1,2 @@
 
-Content of my blob in french that you can show [-->here](https://pdejaeghere.github.io/patfolio/)
+[linkedin](https://www.linkedin.com/in/patrice-de-jaeghere-893b04299/)
