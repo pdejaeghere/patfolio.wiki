@@ -1,17 +1,17 @@
-*J’aime construire,  
-J’aime accompagner,  
-J’aime transmettre,  
-J’aime explorer !*
+*I love building,  
+I love supporting,  
+I love sharing knowledge,  
+I love exploring!*
 
-Construction, animation, transmission, exploration : tels sont les quatre points cardinaux qui ont guidé mes nombreuses années d’expérience, dont une grande partie s’est bâtie autour des logiciels phares de Normand Info pour Beckman Coulter : Remisol Advance et DxOne Workflow Manager (alias R3G).
+Construction, animation, transmission, exploration: these are the four cardinal points that have guided my many years of experience, most of which have been shaped around Normand Info’s flagship software for Beckman Coulter: Remisol Advance and DxOne Workflow Manager (alias R3G).
 
-Le contexte médical, particulièrement exigeant en qualité, sécurité et respect des processus — et plus précisément l’informatique de laboratoire — m’a permis d’appréhender un bel éventail de problématiques :  
-- Architecture (tolérance de panne, performance, coût)  
-- Processus de développement (maintenabilité, tests, documentation, intégration continue)  
+The medical context, which is particularly demanding in terms of quality, safety, and process compliance — and more specifically laboratory informatics — has allowed me to address a wide range of challenges:
 
-Tout en explorant et intégrant les évolutions technologiques (frameworks, cloud, architectures, IA…).
+Architecture (fault tolerance, performance, cost)  
+Development processes (maintainability, testing, documentation, continuous integration)  
+All while exploring and integrating technological advancements (frameworks, cloud, architectures, AI…).
 
-Mettre ma passion et mon énergie au service de projets innovants et utiles pour la société, c’est mon ambition depuis toujours… et pour longtemps.
+Putting my passion and energy to work for innovative and socially valuable projects has always been my ambition… and will continue to be for a long time.
 
 Patrice De Jaeghere
 
